@@ -1,5 +1,5 @@
 <template>
-  <header class="site-header" :class="{ 'site-header--centered': centeredNavigation }">
+  <header class="site-header">
     <div class="shell header-inner">
       <router-link to="/" class="brand" aria-label="Orange Global Media home" @click.capture="handleLogoClick"
         ><img class="wordmark" :src="a.imgGroup" alt="ORANGE" /></router-link
@@ -14,13 +14,12 @@
       </button>
       <nav
         id="main-nav"
-        :class="{ open: menuOpen, 'has-our-work': showOurWork }"
+        :class="{ open: menuOpen }"
         aria-label="Main navigation"
         @click="menuOpen = false"
       >
         <router-link to="/services">Services</router-link
         ><router-link to="/#about-row">About</router-link
-        ><router-link v-if="showOurWork" to="/#our-work">Our Work</router-link
         ><a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
@@ -31,7 +30,6 @@ import { ref } from "vue";
 import { useRouter } from "vue-router";
 import { figmaAssets as a } from "../data/figmaAssets";
 import { shouldOpenCarouselAdmin } from "../utils/carouselAdminEntry";
-defineProps({ centeredNavigation: Boolean, showOurWork: Boolean });
 const menuOpen = ref(false);
 const router = useRouter();
 
@@ -91,16 +89,6 @@ function handleLogoClick(event) {
 }
 .menu-toggle {
   display: none;
-}
-@media (min-width: 1024px) {
-  .header-inner nav.has-our-work {
-    width: calc(574 * var(--du));
-  }
-  .site-header--centered .header-inner nav {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
-  }
 }
 @media (max-width: 1023px) {
   .site-header {

@@ -1,8 +1,8 @@
 {
-  "scope": "Centered homepage Services / About / Our Work / Contact navigation; services keeps three Figma links aligned right. Contact preserves native footer scrolling on desktop and mobile.",
+  "scope": "Homepage and services share right-aligned Services / About / Contact navigation. Contact preserves native footer scrolling on desktop and mobile.",
   "browser": "Chrome headless",
   "base": "http://127.0.0.1:5173",
-  "recordedAt": "2026-12-17T06:01:34.263Z",
+  "recordedAt": "2026-12-17T06:10:41.313Z",
   "viewports": [
     1920,
     390
@@ -23,18 +23,14 @@
           "href": "/#about-row"
         },
         {
-          "text": "Our Work",
-          "href": "/#our-work"
-        },
-        {
           "text": "Contact",
           "href": "#contact"
         }
       ],
       "navigation": {
-        "x": 673,
+        "x": 1455,
         "y": 38,
-        "width": 574,
+        "width": 354,
         "height": 25
       },
       "contact": {
@@ -115,10 +111,6 @@
           "href": "/#about-row"
         },
         {
-          "text": "Our Work",
-          "href": "/#our-work"
-        },
-        {
           "text": "Contact",
           "href": "#contact"
         }
@@ -127,7 +119,7 @@
         "x": 0,
         "y": 80,
         "width": 390,
-        "height": 172.75
+        "height": 137.5625
       },
       "contact": {
         "y": 4209,
