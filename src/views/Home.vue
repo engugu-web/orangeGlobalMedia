@@ -1,5 +1,5 @@
 <template>
-  <Header centered-navigation />
+  <Header centered-navigation show-our-work />
   <main class="home-page">
     <section class="hero shell">
       <p>Guarantee Creativity To Reality</p>
