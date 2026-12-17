@@ -1,5 +1,5 @@
 <template>
-  <header class="site-header">
+  <header class="site-header" :class="{ 'site-header--centered': centeredNavigation }">
     <div class="shell header-inner">
       <router-link to="/" class="brand" aria-label="Orange Global Media home" @click.capture="handleLogoClick"
         ><img class="wordmark" :src="a.imgGroup" alt="ORANGE" /></router-link
@@ -30,6 +30,7 @@ import { ref } from "vue";
 import { useRouter } from "vue-router";
 import { figmaAssets as a } from "../data/figmaAssets";
 import { shouldOpenCarouselAdmin } from "../utils/carouselAdminEntry";
+defineProps({ centeredNavigation: Boolean });
 const menuOpen = ref(false);
 const router = useRouter();
 
@@ -89,6 +90,13 @@ function handleLogoClick(event) {
 }
 .menu-toggle {
   display: none;
+}
+@media (min-width: 1024px) {
+  .site-header--centered .header-inner nav {
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
 }
 @media (max-width: 1023px) {
   .site-header {

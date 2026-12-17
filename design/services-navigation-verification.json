@@ -1,8 +1,8 @@
 {
-  "scope": "Figma right-aligned Services / About / Contact navigation shared by homepage and services; Contact preserves native footer scrolling on desktop and mobile",
+  "scope": "Centered homepage Services / About / Contact navigation; services keeps Figma right alignment. Contact preserves native footer scrolling on desktop and mobile.",
   "browser": "Chrome headless",
   "base": "http://127.0.0.1:5173",
-  "recordedAt": "2026-12-17T03:39:10.254Z",
+  "recordedAt": "2026-12-17T05:47:40.679Z",
   "viewports": [
     1920,
     390
@@ -28,7 +28,7 @@
         }
       ],
       "navigation": {
-        "x": 1455,
+        "x": 783,
         "y": 38,
         "width": 354,
         "height": 25
