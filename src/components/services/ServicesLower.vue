@@ -193,10 +193,12 @@ const partnerships = [
 .portrait-crop img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; object-fit: cover; }
 .celebrity-card:hover, .celebrity-card:focus-visible { z-index: 10; }
 .celebrity-card:hover .portrait-crop, .celebrity-card:focus-visible .portrait-crop { transform: rotate(0deg) scale(1.08); }
-.celebrity-name { position: absolute; isolation: isolate; left: 50%; bottom: calc(100% + 12 * var(--du)); transform: translateX(-50%); min-width: calc(86 * var(--du)); min-height: calc(25 * var(--du)); padding: calc(3 * var(--du)) calc(9 * var(--du)) calc(10 * var(--du)); font: 400 calc(10 * var(--du))/1.2 var(--font-display); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
-.celebrity-name > img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; z-index: -1; }
+.celebrity-name { --bubble-unit: var(--du); --bubble-width: 86; position: absolute; isolation: isolate; left: 50%; bottom: calc(100% + 12 * var(--du)); transform: translateX(-50%); display: grid; grid-template-rows: 76% 24%; place-items: center; width: max-content; min-width: calc(var(--bubble-width) * var(--bubble-unit)); aspect-ratio: var(--bubble-width) / 25; font: 400 calc(10 * var(--bubble-unit))/1.2 var(--font-display); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.celebrity-name > img { position: absolute; inset: 0; width: 100%; height: auto; max-width: none; z-index: -1; }
+.celebrity-name > span { grid-row: 1; padding-inline: calc(9 * var(--bubble-unit)); }
 .female-name > img { transform: rotate(180deg); }
-.female-name { bottom: auto; top: calc(100% + 12 * var(--du)); padding-top: calc(9 * var(--du)); padding-bottom: calc(3 * var(--du)); }
+.female-name { --bubble-width: 72; bottom: auto; top: calc(100% + 12 * var(--du)); grid-template-rows: 24% 76%; }
+.female-name > span { grid-row: 2; }
 .celebrity-card:hover .celebrity-name, .celebrity-card:focus-visible .celebrity-name { opacity: 1; transform: translateX(-50%); }
 .celebrity-kicker { font: 300 calc(24 * var(--du))/1 var(--font-display); }
 .celebrity-section h2 { margin-top: calc(24 * var(--du)); }
@@ -244,11 +246,11 @@ const partnerships = [
   .media-logo { width: calc(80 * var(--logo-unit)); height: calc(80 * var(--logo-unit)); left: calc(var(--logo-x) * var(--logo-unit)); top: calc(var(--logo-y) * var(--logo-unit)); border-radius: calc(14 * var(--logo-unit)); }
   .celebrity-section { margin-top: 100px; min-height: 0; padding-top: 0; }
   .celebrity-section > .section-number { position: static; margin-bottom: 30px; }
-  .celebrity-gallery { height: auto; display: flex; gap: 20px; margin-inline: -20px; padding: 40px 30px; overflow-x: auto; scroll-snap-type: x proximity; }
+  .celebrity-gallery { height: auto; display: flex; gap: 20px; margin-inline: -20px; padding: 60px 30px; overflow-x: auto; scroll-snap-type: x proximity; }
   .celebrity-card { position: relative; left: auto; top: auto; flex: 0 0 150px; width: 150px; height: 150px; border-radius: 16px; scroll-snap-align: center; }
   .portrait-crop { transform: none; }
-  .celebrity-name { min-width: 90px; min-height: 25px; padding: 4px 9px 9px; font-size: 10px; bottom: calc(100% + 10px); transform: translateX(-50%); }
-  .female-name { top: calc(100% + 10px); bottom: auto; padding: 9px 9px 4px; }
+  .celebrity-name { --bubble-unit: 1px; bottom: calc(100% + 10px); }
+  .female-name { top: calc(100% + 10px); bottom: auto; }
   .celebrity-card:hover .portrait-crop, .celebrity-card:focus-visible .portrait-crop { transform: scale(1.06); }
   .celebrity-kicker { margin-top: 20px; font-size: 22px; }
   .celebrity-section h2 { margin-top: 20px; }

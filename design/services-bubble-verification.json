@@ -1,0 +1,320 @@
+{
+  "passed": 35,
+  "measurements": [
+    {
+      "width": 1920,
+      "name": "Baifern",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Mai Davika",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Buakaw",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Mario Maurer",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Treechada Petcharat",
+      "ratio": 2.8804,
+      "size": [
+        118.5,
+        41.140625
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Bie Thassapak Hsu",
+      "ratio": 3.4401,
+      "size": [
+        104.171875,
+        30.28125
+      ]
+    },
+    {
+      "width": 1920,
+      "name": "Prang Kannarun",
+      "ratio": 2.8812,
+      "size": [
+        93.953125,
+        32.609375
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Baifern",
+      "ratio": 2.88,
+      "size": [
+        54,
+        18.75
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Mai Davika",
+      "ratio": 2.88,
+      "size": [
+        54,
+        18.75
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Buakaw",
+      "ratio": 3.44,
+      "size": [
+        64.5,
+        18.75
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Mario Maurer",
+      "ratio": 3.44,
+      "size": [
+        64.5,
+        18.75
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Treechada Petcharat",
+      "ratio": 2.88,
+      "size": [
+        88.875,
+        30.859375
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Bie Thassapak Hsu",
+      "ratio": 3.4418,
+      "size": [
+        78.140625,
+        22.703125
+      ]
+    },
+    {
+      "width": 1440,
+      "name": "Prang Kannarun",
+      "ratio": 2.8818,
+      "size": [
+        70.46875,
+        24.453125
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Baifern",
+      "ratio": 2.8804,
+      "size": [
+        38.390625,
+        13.328125
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Mai Davika",
+      "ratio": 2.8804,
+      "size": [
+        38.390625,
+        13.328125
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Buakaw",
+      "ratio": 3.4408,
+      "size": [
+        45.859375,
+        13.328125
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Mario Maurer",
+      "ratio": 3.4408,
+      "size": [
+        45.859375,
+        13.328125
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Treechada Petcharat",
+      "ratio": 2.881,
+      "size": [
+        63.15625,
+        21.921875
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Bie Thassapak Hsu",
+      "ratio": 3.4405,
+      "size": [
+        55.53125,
+        16.140625
+      ]
+    },
+    {
+      "width": 1024,
+      "name": "Prang Kannarun",
+      "ratio": 2.8822,
+      "size": [
+        50.078125,
+        17.375
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Baifern",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Mai Davika",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Buakaw",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Mario Maurer",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Treechada Petcharat",
+      "ratio": 2.8804,
+      "size": [
+        118.5,
+        41.140625
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Bie Thassapak Hsu",
+      "ratio": 3.4401,
+      "size": [
+        104.171875,
+        30.28125
+      ]
+    },
+    {
+      "width": 390,
+      "name": "Prang Kannarun",
+      "ratio": 2.8812,
+      "size": [
+        93.953125,
+        32.609375
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Baifern",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Mai Davika",
+      "ratio": 2.88,
+      "size": [
+        72,
+        25
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Buakaw",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Mario Maurer",
+      "ratio": 3.44,
+      "size": [
+        86,
+        25
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Treechada Petcharat",
+      "ratio": 2.8804,
+      "size": [
+        118.5,
+        41.140625
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Bie Thassapak Hsu",
+      "ratio": 3.4401,
+      "size": [
+        104.171875,
+        30.28125
+      ]
+    },
+    {
+      "width": 320,
+      "name": "Prang Kannarun",
+      "ratio": 2.8812,
+      "size": [
+        93.953125,
+        32.609375
+      ]
+    }
+  ]
+}
