@@ -34,6 +34,18 @@ npm run build
 
 The production files are generated in `docs/`.
 
+## Services page
+
+`src/components/services/` implements the seven service sections, poster carousel,
+and fullscreen contact panel from Figma frame `337:2`. Optimized images are in
+`src/assets/services/`; the original delivery files are kept separately.
+Asset inventory and verification records are in `design/services-*.json`.
+
+With the dev server running, run `node scripts/verify-services.mjs` to check
+responsive layouts, assets, navigation, carousel controls, and contact behavior.
+The check uses Playwright with Chrome; set `PLAYWRIGHT_MODULE_PATH` if Playwright
+is installed outside the project, and `SERVICES_BASE_URL` to check another local server.
+
 ## Vercel deployment
 
 Connect the existing Vercel project `express-glacier-fotrgir` to the GitHub

@@ -1,0 +1,18 @@
+{
+  "scope": "Historical annotated services revision before the later carousel and navigation corrections",
+  "browser": "Chrome headless",
+  "recordedAt": "2026-12-17T01:39:11.011Z",
+  "passed": 22,
+  "total": 22,
+  "coverage": [
+    "Centered navigation",
+    "Automatic carousel and arrow controls",
+    "Uniform initial KOL images",
+    "Matching smooth KOL/OOH hover with stable hit areas",
+    "Desktop and mobile image loading and overflow"
+  ],
+  "supersededForCarouselAndNavigationBy": [
+    "design/services-carousel-verification.json",
+    "design/services-navigation-verification.json"
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "source": "Figma services frame 337:2 and project delivery folder",
+  "fileKey": "XAbQVqTQhL6Gfx4YSqOc31",
+  "assets": [
+    {
+      "file": "src/assets/services/figma/img1921.svg",
+      "bytes": 2407
+    },
+    {
+      "file": "src/assets/services/figma/imgEllipse23.svg",
+      "bytes": 693
+    },
+    {
+      "file": "src/assets/services/figma/imgEllipse24.svg",
+      "bytes": 1238
+    },
+    {
+      "file": "src/assets/services/figma/imgEllipse25.svg",
+      "bytes": 704
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup35.svg",
+      "bytes": 423
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup36.svg",
+      "bytes": 451
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup61.svg",
+      "bytes": 3003
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup62.svg",
+      "bytes": 668
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup63.svg",
+      "bytes": 1015
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup71.svg",
+      "bytes": 4125
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup72.svg",
+      "bytes": 3668
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup73.svg",
+      "bytes": 3345
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup74.svg",
+      "bytes": 3246
+    },
+    {
+      "file": "src/assets/services/figma/imgGroup75.svg",
+      "bytes": 4754
+    },
+    {
+      "file": "src/assets/services/figma/imgImage53.webp",
+      "bytes": 35152
+    },
+    {
+      "file": "src/assets/services/figma/imgImage54.svg",
+      "bytes": 510
+    },
+    {
+      "file": "src/assets/services/figma/imgImage55.webp",
+      "bytes": 272602
+    },
+    {
+      "file": "src/assets/services/figma/imgImage56.webp",
+      "bytes": 186580
+    },
+    {
+      "file": "src/assets/services/figma/imgImage57.webp",
+      "bytes": 196706
+    },
+    {
+      "file": "src/assets/services/figma/imgImage58.webp",
+      "bytes": 165846
+    },
+    {
+      "file": "src/assets/services/figma/imgImage59.webp",
+      "bytes": 256552
+    },
+    {
+      "file": "src/assets/services/figma/imgImage60.webp",
+      "bytes": 4910
+    },
+    {
+      "file": "src/assets/services/figma/imgImgV302S6A59Fb7350F7B47Ec9F8F2D709F94Affg1.svg",
+      "bytes": 460
+    },
+    {
+      "file": "src/assets/services/figma/imgImgV302S6A59Fb7350F7B47Ec9F8F2D709F94Affg2.webp",
+      "bytes": 56666
+    },
+    {
+      "file": "src/assets/services/figma/imgLine12.svg",
+      "bytes": 258
+    },
+    {
+      "file": "src/assets/services/figma/imgLine13.svg",
+      "bytes": 258
+    },
+    {
+      "file": "src/assets/services/figma/imgLine14.svg",
+      "bytes": 236
+    },
+    {
+      "file": "src/assets/services/figma/imgLine15.svg",
+      "bytes": 236
+    },
+    {
+      "file": "src/assets/services/figma/imgLine16.svg",
+      "bytes": 236
+    },
+    {
+      "file": "src/assets/services/figma/imgLine17.svg",
+      "bytes": 236
+    },
+    {
+      "file": "src/assets/services/figma/imgLine18.svg",
+      "bytes": 261
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle103.webp",
+      "bytes": 32806
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle104.webp",
+      "bytes": 46202
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle105.webp",
+      "bytes": 58286
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle131.webp",
+      "bytes": 157512
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle140.webp",
+      "bytes": 105574
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle144.webp",
+      "bytes": 794778
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle145.webp",
+      "bytes": 30424
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle146.webp",
+      "bytes": 60524
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle147.webp",
+      "bytes": 272956
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle148.webp",
+      "bytes": 382290
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle154.webp",
+      "bytes": 517682
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle155.webp",
+      "bytes": 610240
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle157.webp",
+      "bytes": 512058
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle158.webp",
+      "bytes": 320606
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle159.webp",
+      "bytes": 721926
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle27.webp",
+      "bytes": 293828
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle28.webp",
+      "bytes": 197872
+    },
+    {
+      "file": "src/assets/services/figma/imgRectangle34.webp",
+      "bytes": 275762
+    },
+    {
+      "file": "src/assets/services/figma/imgUnion.svg",
+      "bytes": 374
+    },
+    {
+      "file": "src/assets/services/figma/imgUnion1.svg",
+      "bytes": 381
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-1.webp",
+      "bytes": 389942
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-2.webp",
+      "bytes": 372748
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-3.webp",
+      "bytes": 387388
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-4.webp",
+      "bytes": 376780
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-5.webp",
+      "bytes": 357812
+    },
+    {
+      "file": "src/assets/services/delivery/ooh-workflow.webp",
+      "bytes": 96570
+    },
+    {
+      "file": "src/assets/services/delivery/pr-107.webp",
+      "bytes": 4380
+    },
+    {
+      "file": "src/assets/services/delivery/pr-108.webp",
+      "bytes": 2492
+    },
+    {
+      "file": "src/assets/services/delivery/pr-109.webp",
+      "bytes": 2812
+    },
+    {
+      "file": "src/assets/services/delivery/pr-110.webp",
+      "bytes": 6416
+    },
+    {
+      "file": "src/assets/services/delivery/pr-111.webp",
+      "bytes": 4324
+    },
+    {
+      "file": "src/assets/services/delivery/pr-112.webp",
+      "bytes": 2874
+    },
+    {
+      "file": "src/assets/services/delivery/pr-113.webp",
+      "bytes": 3340
+    },
+    {
+      "file": "src/assets/services/delivery/pr-114.webp",
+      "bytes": 6834
+    },
+    {
+      "file": "src/assets/services/delivery/pr-115.webp",
+      "bytes": 2474
+    },
+    {
+      "file": "src/assets/services/delivery/pr-116.webp",
+      "bytes": 4116
+    },
+    {
+      "file": "src/assets/services/delivery/pr-117.webp",
+      "bytes": 3692
+    },
+    {
+      "file": "src/assets/services/delivery/pr-118.webp",
+      "bytes": 3798
+    },
+    {
+      "file": "src/assets/services/delivery/pr-119.webp",
+      "bytes": 4064
+    },
+    {
+      "file": "src/assets/services/delivery/pr-120.webp",
+      "bytes": 3924
+    },
+    {
+      "file": "src/assets/services/delivery/pr-121.webp",
+      "bytes": 3432
+    },
+    {
+      "file": "src/assets/services/delivery/pr-122.webp",
+      "bytes": 1814
+    },
+    {
+      "file": "src/assets/services/delivery/pr-123.webp",
+      "bytes": 4628
+    },
+    {
+      "file": "src/assets/services/delivery/pr-124.webp",
+      "bytes": 2708
+    },
+    {
+      "file": "src/assets/services/delivery/pr-125.webp",
+      "bytes": 5514
+    },
+    {
+      "file": "src/assets/services/delivery/pr-126.webp",
+      "bytes": 6240
+    },
+    {
+      "file": "src/assets/services/delivery/pr-127.webp",
+      "bytes": 4998
+    },
+    {
+      "file": "src/assets/services/delivery/pr-128.webp",
+      "bytes": 2794
+    },
+    {
+      "file": "src/assets/services/delivery/pr-129.webp",
+      "bytes": 4192
+    },
+    {
+      "file": "src/assets/services/delivery/pr-130.webp",
+      "bytes": 2418
+    },
+    {
+      "file": "src/assets/services/delivery/pr-132.webp",
+      "bytes": 6672
+    },
+    {
+      "file": "src/assets/services/delivery/pr-133.webp",
+      "bytes": 4166
+    },
+    {
+      "file": "src/assets/services/delivery/pr-134.webp",
+      "bytes": 4790
+    },
+    {
+      "file": "src/assets/services/delivery/pr-135.webp",
+      "bytes": 2588
+    },
+    {
+      "file": "src/assets/services/delivery/pr-136.webp",
+      "bytes": 6058
+    },
+    {
+      "file": "src/assets/services/delivery/pr-137.webp",
+      "bytes": 3350
+    },
+    {
+      "file": "src/assets/services/delivery/pr-138.webp",
+      "bytes": 2958
+    },
+    {
+      "file": "src/assets/services/delivery/pr-139.webp",
+      "bytes": 8714
+    },
+    {
+      "file": "src/assets/services/delivery/pr-141.webp",
+      "bytes": 2166
+    },
+    {
+      "file": "src/assets/services/delivery/pr-142.webp",
+      "bytes": 3780
+    },
+    {
+      "file": "src/assets/services/delivery/pr-143.webp",
+      "bytes": 2696
+    },
+    {
+      "file": "src/assets/services/posters/service-1.webp",
+      "bytes": 143114
+    },
+    {
+      "file": "src/assets/services/posters/service-2.webp",
+      "bytes": 191700
+    },
+    {
+      "file": "src/assets/services/posters/service-3.webp",
+      "bytes": 220836
+    },
+    {
+      "file": "src/assets/services/posters/service-4.webp",
+      "bytes": 619982
+    },
+    {
+      "file": "src/assets/services/posters/service-5.webp",
+      "bytes": 158168
+    },
+    {
+      "file": "src/assets/services/posters/service-6.webp",
+      "bytes": 301698
+    },
+    {
+      "file": "src/assets/services/posters/service-7.webp",
+      "bytes": 189916
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "scope": "Services page",
+  "browser": "Chrome headless",
+  "recordedAt": "2026-12-17T01:11:05.793Z",
+  "command": "node scripts/verify-services.mjs",
+  "passed": 41,
+  "total": 41,
+  "viewports": [
+    1920,
+    1440,
+    1024,
+    768,
+    390,
+    320
+  ],
+  "screenshots": [
+    "tmp/services-verification/services-1920.png",
+    "tmp/services-verification/services-1440.png",
+    "tmp/services-verification/services-1024.png",
+    "tmp/services-verification/services-768.png",
+    "tmp/services-verification/services-390.png",
+    "tmp/services-verification/services-320.png",
+    "tmp/services-verification/contact-desktop.png",
+    "tmp/services-verification/contact-mobile.png",
+    "tmp/services-verification/celebrity-tooltip.png"
+  ],
+  "results": [
+    {
+      "name": "1920px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 1920,
+        "document": 1920,
+        "body": 1920
+      }
+    },
+    {
+      "name": "1920px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "1920px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 4,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "1920px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "1920px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "1440px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 1440,
+        "document": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "name": "1440px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "1440px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 4,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "1440px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "1440px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "1024px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 1024,
+        "document": 1024,
+        "body": 1024
+      }
+    },
+    {
+      "name": "1024px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "1024px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 4,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "1024px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "1024px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "768px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 768,
+        "document": 768,
+        "body": 768
+      }
+    },
+    {
+      "name": "768px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "768px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 3,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "768px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "768px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "390px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 390,
+        "document": 390,
+        "body": 390
+      }
+    },
+    {
+      "name": "390px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "390px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 3,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "390px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "390px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "320px: no document horizontal overflow",
+      "passed": true,
+      "detail": {
+        "client": 320,
+        "document": 320,
+        "body": 320
+      }
+    },
+    {
+      "name": "320px: all image elements load",
+      "passed": true,
+      "detail": {
+        "count": 117
+      }
+    },
+    {
+      "name": "320px: CSS image resources load",
+      "passed": true,
+      "detail": {
+        "count": 3,
+        "includesMasks": true
+      }
+    },
+    {
+      "name": "320px: all seven section anchors exist",
+      "passed": true
+    },
+    {
+      "name": "320px: no browser runtime errors",
+      "passed": true
+    },
+    {
+      "name": "carousel: automatic advance",
+      "passed": true
+    },
+    {
+      "name": "carousel: hover pauses automatic advance",
+      "passed": true
+    },
+    {
+      "name": "carousel: next and previous restore original slide",
+      "passed": true
+    },
+    {
+      "name": "carousel: arrow keys navigate",
+      "passed": true
+    },
+    {
+      "name": "carousel: explicit pause persists outside carousel",
+      "passed": true
+    },
+    {
+      "name": "carousel: play resumes after pause",
+      "passed": true
+    },
+    {
+      "name": "desktop Contact: fullscreen, Escape closes, focus returns",
+      "passed": true
+    },
+    {
+      "name": "celebrity labels: hover and keyboard focus reveal correct name",
+      "passed": true
+    },
+    {
+      "name": "home: all seven service links preserved and navigate",
+      "passed": true
+    },
+    {
+      "name": "mobile Contact: menu opens, Contact opens fullscreen, Escape closes",
+      "passed": true
+    },
+    {
+      "name": "mobile Contact: focus returns to a visible navigation control",
+      "passed": true,
+      "detail": {
+        "tag": "BUTTON",
+        "class": "menu-toggle",
+        "visible": true,
+        "text": "Menu"
+      }
+    }
+  ]
+}

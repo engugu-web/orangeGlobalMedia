@@ -1,0 +1,397 @@
+{
+  "scope": "Services carousel continuity and original-design perspective",
+  "browser": "Chrome headless",
+  "recordedAt": "2026-12-17T02:12:15.109Z",
+  "command": "node scripts/verify-services-carousel.mjs",
+  "passed": 12,
+  "total": 12,
+  "viewports": [
+    1920,
+    1440,
+    390,
+    320
+  ],
+  "motionModes": [
+    "no-preference",
+    "reduce"
+  ],
+  "screenshots": [
+    "tmp/services-carousel/geometry-1920.png",
+    "tmp/services-carousel/geometry-1440.png",
+    "tmp/services-carousel/geometry-390.png",
+    "tmp/services-carousel/geometry-320.png",
+    "tmp/services-carousel/transition-no-preference.png",
+    "tmp/services-carousel/transition-reduce.png"
+  ],
+  "results": [
+    {
+      "name": "1920px: image dimensions, inner-edge alignment and overflow",
+      "passed": true,
+      "detail": {
+        "width": 380,
+        "height": 383,
+        "maxInnerEdgeDifference": 0.288,
+        "noHorizontalOverflow": true,
+        "sevenImagesLoaded": true,
+        "points": {
+          "0": {
+            "tl": {
+              "x": 770,
+              "y": 459.734375
+            },
+            "tr": {
+              "x": 1150,
+              "y": 459.734375
+            },
+            "bl": {
+              "x": 770,
+              "y": 842.734375
+            },
+            "br": {
+              "x": 1150,
+              "y": 842.734375
+            }
+          },
+          "1": {
+            "tl": {
+              "x": 1158.1512451171875,
+              "y": 459.51165771484375
+            },
+            "tr": {
+              "x": 1577.0206298828125,
+              "y": 436.22186279296875
+            },
+            "bl": {
+              "x": 1158.1512451171875,
+              "y": 843.0224609375
+            },
+            "br": {
+              "x": 1577.0206298828125,
+              "y": 873.145751953125
+            }
+          },
+          "-1": {
+            "tl": {
+              "x": 342.9793395996094,
+              "y": 436.22186279296875
+            },
+            "tr": {
+              "x": 761.8487548828125,
+              "y": 459.51165771484375
+            },
+            "bl": {
+              "x": 342.9793395996094,
+              "y": 873.145751953125
+            },
+            "br": {
+              "x": 761.8487548828125,
+              "y": 843.0224609375
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "1440px: image dimensions, inner-edge alignment and overflow",
+      "passed": true,
+      "detail": {
+        "width": 285,
+        "height": 287.25,
+        "maxInnerEdgeDifference": 0.216,
+        "noHorizontalOverflow": true,
+        "sevenImagesLoaded": true,
+        "points": {
+          "0": {
+            "tl": {
+              "x": 577.5,
+              "y": 344.765625
+            },
+            "tr": {
+              "x": 862.5,
+              "y": 344.765625
+            },
+            "bl": {
+              "x": 577.5,
+              "y": 632.015625
+            },
+            "br": {
+              "x": 862.5,
+              "y": 632.015625
+            }
+          },
+          "1": {
+            "tl": {
+              "x": 868.6134033203125,
+              "y": 344.59857177734375
+            },
+            "tr": {
+              "x": 1182.7655029296875,
+              "y": 327.1312561035156
+            },
+            "bl": {
+              "x": 868.6134033203125,
+              "y": 632.231689453125
+            },
+            "br": {
+              "x": 1182.7655029296875,
+              "y": 654.8241577148438
+            }
+          },
+          "-1": {
+            "tl": {
+              "x": 257.23455810546875,
+              "y": 327.1312561035156
+            },
+            "tr": {
+              "x": 571.3865966796875,
+              "y": 344.59857177734375
+            },
+            "bl": {
+              "x": 257.23455810546875,
+              "y": 654.8241577148438
+            },
+            "br": {
+              "x": 571.3865966796875,
+              "y": 632.231689453125
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "390px: image dimensions, inner-edge alignment and overflow",
+      "passed": true,
+      "detail": {
+        "width": 182.391,
+        "height": 183.828,
+        "maxInnerEdgeDifference": 0.139,
+        "noHorizontalOverflow": true,
+        "sevenImagesLoaded": true,
+        "points": {
+          "0": {
+            "tl": {
+              "x": 103.8046875,
+              "y": 342.234375
+            },
+            "tr": {
+              "x": 286.1953125,
+              "y": 342.234375
+            },
+            "bl": {
+              "x": 103.8046875,
+              "y": 526.0625
+            },
+            "br": {
+              "x": 286.1953125,
+              "y": 526.0625
+            }
+          },
+          "1": {
+            "tl": {
+              "x": 290.11712646484375,
+              "y": 342.127197265625
+            },
+            "tr": {
+              "x": 491.16400146484375,
+              "y": 330.9479064941406
+            },
+            "bl": {
+              "x": 290.11712646484375,
+              "y": 526.2010498046875
+            },
+            "br": {
+              "x": 491.16400146484375,
+              "y": 540.6571044921875
+            }
+          },
+          "-1": {
+            "tl": {
+              "x": -101.16402435302734,
+              "y": 330.9479064941406
+            },
+            "tr": {
+              "x": 99.88286590576172,
+              "y": 342.127197265625
+            },
+            "bl": {
+              "x": -101.16402435302734,
+              "y": 540.6571044921875
+            },
+            "br": {
+              "x": 99.88286590576172,
+              "y": 526.2010498046875
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "320px: image dimensions, inner-edge alignment and overflow",
+      "passed": true,
+      "detail": {
+        "width": 182.391,
+        "height": 183.828,
+        "maxInnerEdgeDifference": 0.139,
+        "noHorizontalOverflow": true,
+        "sevenImagesLoaded": true,
+        "points": {
+          "0": {
+            "tl": {
+              "x": 68.8046875,
+              "y": 342.234375
+            },
+            "tr": {
+              "x": 251.1953125,
+              "y": 342.234375
+            },
+            "bl": {
+              "x": 68.8046875,
+              "y": 526.0625
+            },
+            "br": {
+              "x": 251.1953125,
+              "y": 526.0625
+            }
+          },
+          "1": {
+            "tl": {
+              "x": 255.1171112060547,
+              "y": 342.127197265625
+            },
+            "tr": {
+              "x": 456.16400146484375,
+              "y": 330.9479064941406
+            },
+            "bl": {
+              "x": 255.1171112060547,
+              "y": 526.2010498046875
+            },
+            "br": {
+              "x": 456.16400146484375,
+              "y": 540.6571044921875
+            }
+          },
+          "-1": {
+            "tl": {
+              "x": -136.1640167236328,
+              "y": 330.9479064941406
+            },
+            "tr": {
+              "x": 64.88286590576172,
+              "y": 342.127197265625
+            },
+            "bl": {
+              "x": -136.1640167236328,
+              "y": 540.6571044921875
+            },
+            "br": {
+              "x": 64.88286590576172,
+              "y": 526.2010498046875
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "no-preference: actual smooth transition includes rendered intermediate frames",
+      "passed": true,
+      "detail": {
+        "frames": 63,
+        "distinctPositions": 54,
+        "wrapsOutsideViewport": 1,
+        "maxVisibleSlotStep": 0.0292,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    },
+    {
+      "name": "no-preference: complete forward and reverse cycles recycle only outside the viewport",
+      "passed": true,
+      "detail": {
+        "frames": 834,
+        "distinctPositions": 650,
+        "wrapsOutsideViewport": 14,
+        "maxVisibleSlotStep": 0.0558,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    },
+    {
+      "name": "no-preference: rapid controls preserve the queued order without jumps",
+      "passed": true,
+      "detail": {
+        "frames": 219,
+        "distinctPositions": 177,
+        "wrapsOutsideViewport": 4,
+        "maxVisibleSlotStep": 0.032,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true,
+        "finalIndex": 6,
+        "expectedIndex": 6
+      }
+    },
+    {
+      "name": "no-preference: autoplay uses the same smooth motion",
+      "passed": true,
+      "detail": {
+        "frames": 74,
+        "distinctPositions": 54,
+        "wrapsOutsideViewport": 1,
+        "maxVisibleSlotStep": 0.0293,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    },
+    {
+      "name": "reduce: actual smooth transition includes rendered intermediate frames",
+      "passed": true,
+      "detail": {
+        "frames": 61,
+        "distinctPositions": 55,
+        "wrapsOutsideViewport": 1,
+        "maxVisibleSlotStep": 0.0292,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    },
+    {
+      "name": "reduce: complete forward and reverse cycles recycle only outside the viewport",
+      "passed": true,
+      "detail": {
+        "frames": 885,
+        "distinctPositions": 591,
+        "wrapsOutsideViewport": 14,
+        "maxVisibleSlotStep": 0.0862,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    },
+    {
+      "name": "reduce: rapid controls preserve the queued order without jumps",
+      "passed": true,
+      "detail": {
+        "frames": 223,
+        "distinctPositions": 184,
+        "wrapsOutsideViewport": 4,
+        "maxVisibleSlotStep": 0.0291,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true,
+        "finalIndex": 6,
+        "expectedIndex": 6
+      }
+    },
+    {
+      "name": "reduce: autoplay uses the same smooth motion",
+      "passed": true,
+      "detail": {
+        "frames": 60,
+        "distinctPositions": 54,
+        "wrapsOutsideViewport": 1,
+        "maxVisibleSlotStep": 0.0293,
+        "imageSourcesStable": true,
+        "allFramesOpaque": true
+      }
+    }
+  ],
+  "frameSamplingNote": "Animation and screenshot capture run separately. Continuity analysis accounts for the current and immediately preceding rAF interval because Vue DOM updates can follow the observing callback."
+}

@@ -1,0 +1,48 @@
+{
+  "scope": "Homepage and services share the same Header: four centered links and native Contact footer navigation",
+  "browser": "Chrome headless",
+  "recordedAt": "2026-12-17T02:32:40.914Z",
+  "command": "SERVICES_REVISION=1 SERVICES_CHECK_FILTER=\"^(navigation:|desktop Contact:|mobile Contact:)\" node scripts/verify-services.mjs",
+  "passed": 4,
+  "total": 4,
+  "results": [
+    {
+      "name": "navigation: services links are centered like the homepage",
+      "passed": true,
+      "detail": {
+        "center": 720,
+        "viewportCenter": 720
+      }
+    },
+    {
+      "name": "desktop Contact: scrolls to footer like homepage navigation",
+      "passed": true
+    },
+    {
+      "name": "mobile Contact: menu closes and scrolls to footer like homepage",
+      "passed": true
+    },
+    {
+      "name": "navigation: service menu items and destinations match homepage",
+      "passed": true,
+      "detail": [
+        {
+          "text": "Services",
+          "href": "/services"
+        },
+        {
+          "text": "About",
+          "href": "/#about-row"
+        },
+        {
+          "text": "Our Work",
+          "href": "/#our-work"
+        },
+        {
+          "text": "Contact",
+          "href": "#contact"
+        }
+      ]
+    }
+  ]
+}

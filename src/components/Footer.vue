@@ -1,6 +1,6 @@
 <template>
-  <footer id="contact" class="site-footer" :class="{ 'is-near-email': nearEmail }" @pointermove="trackEmailPointer" @pointerleave="nearEmail = false" @click="copyNearbyEmail">
-    <a class="back-top" href="#app">TOP</a>
+  <footer :id="overlay ? undefined : 'contact'" class="site-footer" :class="{ 'is-near-email': nearEmail }" @pointermove="trackEmailPointer" @pointerleave="nearEmail = false" @click="copyNearbyEmail">
+    <a v-if="!overlay" class="back-top" href="#app">TOP</a>
     <div class="footer-orbit" aria-hidden="true">
       <img :src="a.img13X4" alt="" />
     </div>
@@ -25,13 +25,13 @@
         @click.stop="copyEmail"
         @focus="focusEmail"
         @blur="keyboardHint = false"
-        aria-describedby="footer-copy-hint"
+        :aria-describedby="overlay ? 'overlay-copy-hint' : 'footer-copy-hint'"
         />
       </div>
-      <Teleport to="body">
+      <Teleport to="body" :disabled="overlay">
         <span
           v-show="nearEmail || keyboardHint || copyStatus"
-          id="footer-copy-hint"
+          :id="overlay ? 'overlay-copy-hint' : 'footer-copy-hint'"
           class="copy-hint"
           :class="{ 'has-feedback': copyStatus }"
           :style="{ left: hintPosition.x + 'px', top: hintPosition.y + 'px', maxWidth: `min(280px, calc(100vw - ${hintPosition.x + 8}px))` }"
@@ -42,13 +42,13 @@
         >
       </Teleport>
     </div>
-    <nav class="footer-nav shell" aria-label="Footer navigation">
+    <nav class="footer-nav shell" aria-label="Footer navigation" @click="overlay && $event.target.closest('a') && emit('navigate')">
       <router-link to="/services">Services</router-link
       ><router-link to="/#about-row">About</router-link
       ><router-link to="/#our-work">Our Work</router-link
-      ><button type="button" @click="dialogVisible = true">Contact</button>
+      ><button type="button" @click="fullScreenContact || overlay ? emit('contact') : dialogVisible = true">Contact</button>
     </nav>
-    <Dialog :dialog-visible="dialogVisible" @close="dialogVisible = false" />
+    <Dialog v-if="!overlay" :dialog-visible="dialogVisible" @close="dialogVisible = false" />
   </footer>
 </template>
 <script setup>
@@ -56,6 +56,8 @@ import { ref, onMounted, onBeforeUnmount } from "vue";
 import { figmaAssets as a } from "../data/figmaAssets";
 import emailArtwork from "../assets/image/email.png";
 import Dialog from "./Dialog.vue";
+defineProps({ overlay: Boolean, fullScreenContact: Boolean });
+const emit = defineEmits(['contact', 'navigate']);
 const dialogVisible = ref(false);
 const copyStatus = ref("");
 const emailButton = ref(null);
