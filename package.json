@@ -7,6 +7,7 @@
     "node": "24.x"
   },
   "scripts": {
+    "carousel:sync": "node scripts/sync-carousel-images.mjs",
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview"

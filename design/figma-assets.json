@@ -34,7 +34,8 @@
       768,
       464
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle12",
@@ -47,7 +48,8 @@
       320,
       195
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle8",
@@ -60,7 +62,8 @@
       579,
       354
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle13",
@@ -73,7 +76,8 @@
       525,
       320
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle9",
@@ -86,7 +90,8 @@
       758,
       424
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle14",
@@ -99,7 +104,8 @@
       320,
       174
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle10",
@@ -112,7 +118,8 @@
       526,
       296
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle15",
@@ -125,7 +132,8 @@
       320,
       180
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle11",
@@ -138,7 +146,8 @@
       320,
       195
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle16",
@@ -151,7 +160,8 @@
       320,
       180
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle17",
@@ -164,7 +174,8 @@
       525,
       320
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgRectangle18",
@@ -177,7 +188,8 @@
       610,
       379
     ],
-    "renderOptimization": "2x maximum design-slot resolution; original and pixel-identical lossless master retained"
+    "renderOptimization": "Historical design provenance only. Legacy source and runtime image files removed; replaced by src/data/carouselSnapshot.json and src/assets/carousel/.",
+    "status": "retired"
   },
   {
     "key": "imgGlobal1",

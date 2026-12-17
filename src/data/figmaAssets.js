@@ -1,17 +1,5 @@
 // Original resources from Figma landing page 157:4; provenance in design/figma-assets.json.
 import img13X2 from "../assets/image/资源 1@3x 2.png";
-import imgRectangle7 from "../assets/figma/6a087-2x.webp";
-import imgRectangle12 from "../assets/figma/0e809-2x.webp";
-import imgRectangle8 from "../assets/figma/ec0dc-2x.webp";
-import imgRectangle13 from "../assets/figma/1da4a-2x.webp";
-import imgRectangle9 from "../assets/figma/6aaf2-2x.webp";
-import imgRectangle14 from "../assets/figma/08308-2x.webp";
-import imgRectangle10 from "../assets/figma/23d14-2x.webp";
-import imgRectangle15 from "../assets/figma/ba6c9-2x.webp";
-import imgRectangle11 from "../assets/figma/1c354-2x.webp";
-import imgRectangle16 from "../assets/figma/73c98-2x.webp";
-import imgRectangle17 from "../assets/figma/56c73-2x.webp";
-import imgRectangle18 from "../assets/figma/d9c54-2x.webp";
 import img1 from "../assets/figma/c3360.webp";
 import imgFunplusRemovebgPreview1 from "../assets/figma/64143.webp";
 import imgIgg1 from "../assets/figma/8b6ac.webp";
@@ -56,18 +44,6 @@ import imgGroup1 from "../assets/figma/bbc4c.svg";
 import imgGroup29 from "../assets/figma/c938c.svg";
 export const figmaAssets = {
   img13X2,
-  imgRectangle7,
-  imgRectangle12,
-  imgRectangle8,
-  imgRectangle13,
-  imgRectangle9,
-  imgRectangle14,
-  imgRectangle10,
-  imgRectangle15,
-  imgRectangle11,
-  imgRectangle16,
-  imgRectangle17,
-  imgRectangle18,
   img1,
   imgFunplusRemovebgPreview1,
   imgIgg1,

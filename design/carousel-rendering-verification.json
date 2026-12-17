@@ -1,0 +1,45 @@
+{
+  "scope": "Homepage carousel does not flash retired images; published image loading and footer navigation",
+  "base": "http://127.0.0.1:5173",
+  "recordedAt": "2026-12-17T08:01:25.775Z",
+  "passed": 7,
+  "total": 7,
+  "results": [
+    {
+      "name": "delayed manifest: only current bundled images on first render, refresh, and route return",
+      "passed": true,
+      "detail": {
+        "bundledImages": 14,
+        "legacyRequests": 0
+      }
+    },
+    {
+      "name": "failed manifest: bundled published images remain visible",
+      "passed": true
+    },
+    {
+      "name": "unchanged manifest: no image replacement or carousel phase reset",
+      "passed": true
+    },
+    {
+      "name": "new manifest: preload atomically, retain loaded set across route/refresh, never revert on image error",
+      "passed": true,
+      "detail": {
+        "remoteImages": 2,
+        "persistedAcrossRefresh": true
+      }
+    },
+    {
+      "name": "failed new-image preload: retain current set without storing incomplete update",
+      "passed": true
+    },
+    {
+      "name": "footer 1920px: homepage and services contain only Services / About / Contact",
+      "passed": true
+    },
+    {
+      "name": "footer 390px: homepage and services contain only Services / About / Contact",
+      "passed": true
+    }
+  ]
+}

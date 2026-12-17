@@ -45,7 +45,6 @@
     <nav class="footer-nav shell" aria-label="Footer navigation" @click="overlay && $event.target.closest('a') && emit('navigate')">
       <router-link to="/services">Services</router-link
       ><router-link to="/#about-row">About</router-link
-      ><router-link to="/#our-work">Our Work</router-link
       ><button type="button" @click="fullScreenContact || overlay ? emit('contact') : dialogVisible = true">Contact</button>
     </nav>
     <Dialog v-if="!overlay" :dialog-visible="dialogVisible" @close="dialogVisible = false" />

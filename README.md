@@ -68,9 +68,18 @@ and immutable image URLs. Once that workflow succeeds, refresh the website to
 load the new images; no website-code commit or Vercel rebuild is needed.
 
 Vercel proxies `/carousel/*` to that repository's Pages publication. Vite dev
-and preview use the same proxy. The original carousel images remain a fallback
-when the manifest or initial images fail to load. Twelve fixed frames and the
-existing two-second interval remain unchanged regardless of image count.
+and preview use the same proxy. The current 14 published images are bundled in
+`src/assets/carousel/` and listed in `src/data/carouselSnapshot.json`, so the first
+render does not depend on the image host. The retired Figma carousel images have
+been deleted. A matching remote manifest keeps the bundled URLs and animation
+position; a newer valid set is preloaded before use and remembered across route
+changes and refreshes. Failed requests keep the current set, without switching
+to legacy artwork. Twelve fixed frames and the two-second interval are unchanged.
+
+Run `npm run carousel:sync` before building when updating the bundled snapshot.
+It downloads the current published manifest and verifies each image's SHA-256.
+The online editor continues to update the remote set without a website rebuild;
+the bundled first-visit snapshot changes only with a new website deployment.
 
 ## Hidden carousel settings
 
@@ -109,3 +118,6 @@ images remain available through Git history.
 Run `node scripts/verify-carousel-admin.mjs` for authentication, uploads,
 concurrency and publish-state checks with mocked storage (no remote writes), and
 `node scripts/verify-carousel.mjs` for the existing homepage image loader.
+With Vite running, `node scripts/verify-carousel-rendering.mjs` checks initial
+rendering, refreshes, route changes, failed downloads, background updates and
+the footer navigation in Chrome.
