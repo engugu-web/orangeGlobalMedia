@@ -1,31 +1,19 @@
 {
-  "scope": "Homepage and services share the same Header: four centered links and native Contact footer navigation",
+  "scope": "Figma right-aligned Services / About / Contact navigation shared by homepage and services; Contact preserves native footer scrolling on desktop and mobile",
   "browser": "Chrome headless",
-  "recordedAt": "2026-12-17T02:32:40.914Z",
-  "command": "SERVICES_REVISION=1 SERVICES_CHECK_FILTER=\"^(navigation:|desktop Contact:|mobile Contact:)\" node scripts/verify-services.mjs",
+  "base": "http://127.0.0.1:5173",
+  "recordedAt": "2026-12-17T03:39:10.254Z",
+  "viewports": [
+    1920,
+    390
+  ],
   "passed": 4,
   "total": 4,
   "results": [
     {
-      "name": "navigation: services links are centered like the homepage",
+      "name": "home 1920px: Figma navigation and native Contact scroll",
       "passed": true,
-      "detail": {
-        "center": 720,
-        "viewportCenter": 720
-      }
-    },
-    {
-      "name": "desktop Contact: scrolls to footer like homepage navigation",
-      "passed": true
-    },
-    {
-      "name": "mobile Contact: menu closes and scrolls to footer like homepage",
-      "passed": true
-    },
-    {
-      "name": "navigation: service menu items and destinations match homepage",
-      "passed": true,
-      "detail": [
+      "links": [
         {
           "text": "Services",
           "href": "/services"
@@ -35,13 +23,167 @@
           "href": "/#about-row"
         },
         {
-          "text": "Our Work",
-          "href": "/#our-work"
+          "text": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "navigation": {
+        "x": 1455,
+        "y": 38,
+        "width": 354,
+        "height": 25
+      },
+      "contact": {
+        "y": 5265,
+        "hash": "#contact",
+        "footer": {
+          "x": 0,
+          "y": 30.40625,
+          "width": 1920,
+          "height": 1080,
+          "top": 30.40625,
+          "right": 1920,
+          "bottom": 1110.40625,
+          "left": 0
+        },
+        "overflow": "visible",
+        "bodyPosition": "static"
+      },
+      "screenshots": [
+        "tmp/services-navigation/home-1920-navigation.png",
+        "tmp/services-navigation/home-1920-contact.png"
+      ]
+    },
+    {
+      "name": "services 1920px: Figma navigation and native Contact scroll",
+      "passed": true,
+      "links": [
+        {
+          "text": "Services",
+          "href": "/services"
+        },
+        {
+          "text": "About",
+          "href": "/#about-row"
         },
         {
           "text": "Contact",
           "href": "#contact"
         }
+      ],
+      "navigation": {
+        "x": 1455,
+        "y": 38,
+        "width": 354,
+        "height": 25
+      },
+      "contact": {
+        "y": 8141,
+        "hash": "#contact",
+        "footer": {
+          "x": 0,
+          "y": 29.875,
+          "width": 1920,
+          "height": 1080,
+          "top": 29.875,
+          "right": 1920,
+          "bottom": 1109.875,
+          "left": 0
+        },
+        "overflow": "visible",
+        "bodyPosition": "static"
+      },
+      "screenshots": [
+        "tmp/services-navigation/services-1920-navigation.png",
+        "tmp/services-navigation/services-1920-contact.png"
+      ]
+    },
+    {
+      "name": "home 390px: Figma navigation and native Contact scroll",
+      "passed": true,
+      "links": [
+        {
+          "text": "Services",
+          "href": "/services"
+        },
+        {
+          "text": "About",
+          "href": "/#about-row"
+        },
+        {
+          "text": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "navigation": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 137.5625
+      },
+      "contact": {
+        "y": 4209,
+        "hash": "#contact",
+        "footer": {
+          "x": 0,
+          "y": 246.390625,
+          "width": 390,
+          "height": 597.953125,
+          "top": 246.390625,
+          "right": 390,
+          "bottom": 844.34375,
+          "left": 0
+        },
+        "overflow": "visible",
+        "bodyPosition": "static"
+      },
+      "screenshots": [
+        "tmp/services-navigation/home-390-navigation.png",
+        "tmp/services-navigation/home-390-contact.png"
+      ]
+    },
+    {
+      "name": "services 390px: Figma navigation and native Contact scroll",
+      "passed": true,
+      "links": [
+        {
+          "text": "Services",
+          "href": "/services"
+        },
+        {
+          "text": "About",
+          "href": "/#about-row"
+        },
+        {
+          "text": "Contact",
+          "href": "#contact"
+        }
+      ],
+      "navigation": {
+        "x": 0,
+        "y": 80,
+        "width": 390,
+        "height": 137.5625
+      },
+      "contact": {
+        "y": 8376,
+        "hash": "#contact",
+        "footer": {
+          "x": 0,
+          "y": 246.25,
+          "width": 390,
+          "height": 597.953125,
+          "top": 246.25,
+          "right": 390,
+          "bottom": 844.203125,
+          "left": 0
+        },
+        "overflow": "visible",
+        "bodyPosition": "static"
+      },
+      "screenshots": [
+        "tmp/services-navigation/services-390-navigation.png",
+        "tmp/services-navigation/services-390-contact.png"
       ]
     }
   ]

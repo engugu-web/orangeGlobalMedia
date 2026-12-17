@@ -13,6 +13,11 @@ const router = createRouter({
       name: "services",
       component: () => import("../views/Services.vue"),
     },
+    {
+      path: "/admin/carousel",
+      name: "carousel-settings",
+      component: () => import("../views/CarouselSettings.vue"),
+    },
   ],
   scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition;

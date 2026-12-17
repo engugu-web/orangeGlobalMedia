@@ -1,7 +1,7 @@
 <template>
   <header class="site-header">
     <div class="shell header-inner">
-      <router-link to="/" class="brand" aria-label="Orange Global Media home"
+      <router-link to="/" class="brand" aria-label="Orange Global Media home" @click.capture="handleLogoClick"
         ><img class="wordmark" :src="a.imgGroup" alt="ORANGE" /></router-link
       ><button
         class="menu-toggle"
@@ -20,7 +20,6 @@
       >
         <router-link to="/services">Services</router-link
         ><router-link to="/#about-row">About</router-link
-        ><router-link to="/#our-work">Our Work</router-link
         ><a class="nav-contact" href="#contact">Contact</a>
       </nav>
     </div>
@@ -28,8 +27,18 @@
 </template>
 <script setup>
 import { ref } from "vue";
+import { useRouter } from "vue-router";
 import { figmaAssets as a } from "../data/figmaAssets";
+import { shouldOpenCarouselAdmin } from "../utils/carouselAdminEntry";
 const menuOpen = ref(false);
+const router = useRouter();
+
+function handleLogoClick(event) {
+  if (!shouldOpenCarouselAdmin(event)) return;
+  event.preventDefault();
+  menuOpen.value = false;
+  return router.push("/admin/carousel");
+}
 </script>
 <style scoped>
 .site-header {
@@ -66,12 +75,11 @@ const menuOpen = ref(false);
 .header-inner nav {
   position: absolute;
   top: calc(38 * var(--du));
-  left: 50%;
-  transform: translateX(-50%);
+  right: calc(1 * var(--du));
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: calc(574 * var(--du));
+  width: calc(354 * var(--du));
   height: calc(25 * var(--du));
   font: 400 calc(18 * var(--du))/1 var(--font-display);
   letter-spacing: 0;

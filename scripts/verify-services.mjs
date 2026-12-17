@@ -95,11 +95,15 @@ try {
   const next = page.getByRole('button', { name: 'Next service', exact: true });
   const previous = page.getByRole('button', { name: 'Previous service', exact: true });
 
-  await check('navigation: services links are centered like the homepage', async () => {
+  await check('navigation: services links align right at the Figma position', async () => {
     const rect = await page.locator('#main-nav').boundingBox();
-    assert.ok(Math.abs(rect.x + rect.width / 2 - 720) <= 1, JSON.stringify(rect));
-    await page.screenshot({ path: path.join(output, 'hero-centered.png') });
-    return { center: rect.x + rect.width / 2, viewportCenter: 720 };
+    const scale = page.viewportSize().width / 1920;
+    const expected = { x: 1455 * scale, y: 38 * scale, width: 354 * scale, height: 25 * scale };
+    for (const dimension of Object.keys(expected)) {
+      assert.ok(Math.abs(rect[dimension] - expected[dimension]) <= 1, JSON.stringify({ rect, expected }));
+    }
+    await page.screenshot({ path: path.join(output, 'hero-navigation.png') });
+    return { rect, expected };
   });
   await check('carousel: only previous and next buttons remain', async () => {
     assert.equal(await page.locator('.carousel-controls button').count(), 2);
@@ -219,7 +223,7 @@ try {
       assert.equal(hovered.border, rest.border, 'Border width must not jump');
       assert.equal(hovered.color, 'rgb(234, 90, 46)');
       assert.notEqual(hovered.shadow, 'none');
-      assert.ok(hovered.duration.split(',').every(value => Number.parseFloat(value) >= .4));
+      assert.ok(Number.parseFloat(hovered.duration.split(',')[0]) >= .4, 'The transform should retain its smooth transition');
       const after = await card.boundingBox();
       for (const key of ['x', 'y', 'width', 'height']) assert.ok(Math.abs(after[key] - before[key]) < .5, `Hit area moved: ${key}`);
       await page.locator(gallery.container).screenshot({ path: path.join(output, `${gallery.name.toLowerCase()}-hover.png`) });
@@ -239,6 +243,63 @@ try {
       return { cards: initial.length, hoverScale: hovered.scale, hoverAngle: hovered.angle, transition: hovered.duration, stableHitArea: true, keyboardFocusMatches: true };
     });
   }
+  await check('gallery: KOL active artwork stays above adjacent returning cards', async () => {
+    const cards = page.locator('.kol-preview');
+    await page.mouse.move(0, 0);
+    await page.evaluate(() => document.activeElement?.blur());
+    await cards.nth(2).scrollIntoViewIfNeeded();
+    await page.waitForTimeout(500);
+    let overlapSamples = 0;
+    const assertTopArtwork = async (activeIndex, adjacentIndex) => {
+      const sample = await page.evaluate(({ activeIndex, adjacentIndex }) => {
+        const cards = [...document.querySelectorAll('.kol-preview')];
+        const artwork = cards.map(card => card.querySelector('.kol-preview-artwork'));
+        const a = artwork[activeIndex].getBoundingClientRect();
+        const b = artwork[adjacentIndex].getBoundingClientRect();
+        const bounds = { left: Math.max(a.left, b.left), right: Math.min(a.right, b.right), top: Math.max(a.top, b.top), bottom: Math.min(a.bottom, b.bottom) };
+        const originalEvents = artwork.map(element => element.style.pointerEvents);
+        // Include the painted artwork in hit testing without changing the pointer position.
+        artwork.forEach(element => element.style.pointerEvents = 'auto');
+        const overlaps = [];
+        try {
+          for (let x = bounds.left + 2; x < bounds.right - 2; x += 4) {
+            for (let y = bounds.top + 5; y < bounds.bottom - 5; y += 12) {
+              const order = [...new Set(document.elementsFromPoint(x, y).map(element => cards.indexOf(element.closest('.kol-preview'))).filter(index => index >= 0))];
+              if (order.includes(activeIndex) && order.includes(adjacentIndex)) overlaps.push({ x, y, top: order[0] });
+            }
+          }
+        } finally { artwork.forEach((element, index) => element.style.pointerEvents = originalEvents[index]); }
+        return { active: getComputedStyle(cards[activeIndex]).zIndex, adjacent: getComputedStyle(cards[adjacentIndex]).zIndex, overlaps };
+      }, { activeIndex, adjacentIndex });
+      assert.ok(sample.overlaps.length > 0, `Expected overlapping artwork: ${JSON.stringify(sample)}`);
+      assert.ok(sample.overlaps.every(point => point.top === activeIndex), `Active artwork was covered: ${JSON.stringify(sample)}`);
+      overlapSamples += sample.overlaps.length;
+    };
+    await cards.nth(2).hover();
+    await page.waitForTimeout(500);
+    for (const activeIndex of [1, 2, 1, 2, 1, 2]) {
+      const previousIndex = activeIndex === 1 ? 2 : 1;
+      await cards.nth(activeIndex).hover();
+      await page.waitForTimeout(70);
+      await assertTopArtwork(activeIndex, previousIndex);
+    }
+    await page.mouse.move(0, 0);
+    await page.waitForTimeout(70);
+    const returning = await cards.nth(2).locator('.kol-preview-artwork').evaluate(element => getComputedStyle(element).zIndex);
+    assert.equal(returning, '1', 'Returning artwork should remain above idle cards');
+    await page.waitForTimeout(500);
+    assert.equal(await cards.nth(2).locator('.kol-preview-artwork').evaluate(element => getComputedStyle(element).zIndex), '0');
+    await page.keyboard.press('Tab');
+    await cards.nth(2).focus();
+    await page.waitForTimeout(500);
+    await cards.nth(1).hover();
+    await page.waitForTimeout(100);
+    await assertTopArtwork(1, 2);
+    await page.locator('.kol-gallery').screenshot({ path: path.join(output, 'kol-adjacent-hover.png') });
+    await page.evaluate(() => document.activeElement?.blur());
+    await page.mouse.move(0, 0);
+    return { switches: 6, overlapSamples, returningLayerPreserved: true, pointerAboveKeyboardFocus: true };
+  });
   await check('desktop Contact: scrolls to footer like homepage navigation', async () => {
     const contact = page.locator('#main-nav .nav-contact');
     assert.equal(await contact.getAttribute('href'), '#contact');
@@ -299,7 +360,11 @@ try {
     await mobilePage.goto(base, { waitUntil: 'domcontentloaded' });
     await mobilePage.locator('.site-header').waitFor();
     assert.deepEqual(servicesLinks, await links(mobilePage));
-    assert.equal(servicesLinks.length, 4);
+    assert.deepEqual(servicesLinks, [
+      { text: 'Services', href: '/services' },
+      { text: 'About', href: '/#about-row' },
+      { text: 'Contact', href: '#contact' },
+    ]);
     return servicesLinks;
   });
   await mobile.close();
@@ -311,14 +376,14 @@ try {
   const failed = results.filter(result => !result.passed);
   if (revision && !process.env.SERVICES_CHECK_FILTER) {
     await writeFile(path.join(root, 'design', 'services-revision-verification.json'), JSON.stringify({
-      scope: 'Annotated services revision: centered navigation, automatic carousel without playback button, uniform KOL images, matching smooth KOL/OOH hover',
+      scope: 'Annotated services revision: Figma right-aligned navigation, automatic carousel without playback button, uniform KOL images, matching smooth KOL/OOH hover',
       browser: report.browser,
       recordedAt: report.recordedAt,
       command: 'SERVICES_REVISION=1 node scripts/verify-services.mjs',
       passed: results.length - failed.length,
       total: results.length,
       viewports: [1920, 390, 1440],
-      screenshots: ['services-1920.png', 'services-390.png', 'hero-centered.png', 'kol-rest.png', 'kol-hover.png', 'ooh-rest.png', 'ooh-hover.png'].map(file => `tmp/services-revision/${file}`),
+      screenshots: ['services-1920.png', 'services-390.png', 'hero-navigation.png', 'kol-rest.png', 'kol-hover.png', 'ooh-rest.png', 'ooh-hover.png'].map(file => `tmp/services-revision/${file}`),
       results,
     }, null, 2) + '\n');
   }

@@ -62,7 +62,7 @@ Figma measurements and verification records are stored in `design/`.
 ## Independent carousel image repository
 
 Homepage carousel images are managed in [orangeGlobalMedia-images](https://github.com/engugu-web/orangeGlobalMedia-images),
-with a local checkout at `D:\orangeMidea\engugu-images`. Edit only its `images/`
+with a local checkout at `D:\orangeGlobalMedia-images`. Edit only its `images/`
 folder and push `main`. Its Pages workflow creates a filename-sorted manifest
 and immutable image URLs. Once that workflow succeeds, refresh the website to
 load the new images; no website-code commit or Vercel rebuild is needed.
@@ -71,3 +71,41 @@ Vercel proxies `/carousel/*` to that repository's Pages publication. Vite dev
 and preview use the same proxy. The original carousel images remain a fallback
 when the manifest or initial images fail to load. Twelve fixed frames and the
 existing two-second interval remain unchanged regardless of image count.
+
+## Hidden carousel settings
+
+Click the website logo five times within three seconds to open `/admin/carousel`.
+A normal click still returns home. The route is not in the navigation and sends
+`noindex`; a server-side password is required to read or change the image list.
+
+After login, replace, add, remove or reorder the images. Changes remain a draft
+until **发布到首页** is clicked. The editor accepts 1–48 images, optimizes large
+uploads in the browser, and uploads one image at a time (3 MiB maximum after
+optimization). Publishing creates one atomic commit in the image repository,
+then waits for its Pages workflow. Refresh the homepage after publication.
+The website's twelve frames, crop and timing are unchanged.
+
+The Vercel function is `api/carousel-admin.js`; its shared implementation lives
+in `server/carouselAdmin.js`. Configure these **server-only** environment variables
+in Vercel, then deploy again:
+
+- `CAROUSEL_ADMIN_PASSWORD`: a unique password of at least 16 characters.
+- `CAROUSEL_GITHUB_TOKEN`: preferably a fine-grained GitHub token restricted to
+  `engugu-web/orangeGlobalMedia-images`, with **Contents: read/write** and
+  **Actions: read**. Keep it current before its expiration date.
+
+For local development, copy `.env.example` to the ignored `.env.local`, fill in
+the values and restart Vite. Vite dev and preview expose the same API. Never use
+`VITE_` prefixes for these secrets, put them in browser storage or commit them.
+Changing either secret invalidates existing eight-hour login sessions. Cookies
+are HttpOnly and SameSite=Strict (and Secure in production); writes require a
+matching Origin. Invalid-password throttling is per running server instance.
+
+The editor checks the repository revision before publishing and uses a
+non-forced branch update, so concurrent edits require reloading. A failed Pages
+publication can be retried explicitly from the editor. Previously published
+images remain available through Git history.
+
+Run `node scripts/verify-carousel-admin.mjs` for authentication, uploads,
+concurrency and publish-state checks with mocked storage (no remote writes), and
+`node scripts/verify-carousel.mjs` for the existing homepage image loader.

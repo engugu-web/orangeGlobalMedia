@@ -152,12 +152,13 @@ const partnerships = [
 .ooh-tagline { margin-top: calc(24 * var(--du)); }
 .ooh-description { width: calc(675 * var(--du)); margin: calc(24 * var(--du)) auto 0; }
 .ooh-gallery { display: flex; justify-content: space-between; align-items: center; margin-top: calc(26 * var(--du)); padding-block: calc(60 * var(--du)); mask: linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent); }
-.ooh-card { --preview-unit: var(--du); flex: 0 0 calc(220 * var(--du)); position: relative; z-index: 0; border-radius: calc(11 * var(--du)); outline-offset: 4px; transition: z-index 0s 450ms; }
-.ooh-card-artwork { display: block; position: relative; width: 100%; border-radius: inherit; pointer-events: none; transform: scale(1) rotate(0deg); transition: transform 450ms cubic-bezier(.22,.61,.36,1), box-shadow 450ms cubic-bezier(.22,.61,.36,1); }
-.ooh-card-artwork::after { content: ""; position: absolute; inset: 0; border: calc(2 * var(--preview-unit)) solid transparent; border-radius: inherit; transition: border-color 450ms cubic-bezier(.22,.61,.36,1); }
+.ooh-card { --preview-unit: var(--du); flex: 0 0 calc(220 * var(--du)); position: relative; z-index: 0; border-radius: calc(14 * var(--du)); outline-offset: 4px; transition: z-index 0s 450ms; }
+.ooh-card-artwork { display: block; position: relative; width: 100%; overflow: hidden; border-radius: inherit; pointer-events: none; transform: scale(1) rotate(0deg); transition: transform 450ms cubic-bezier(.22,.61,.36,1), box-shadow 450ms cubic-bezier(.22,.61,.36,1); }
+/* Cover the gray frame baked into the photos, including its rounded corners. */
+.ooh-card-artwork::after { content: ""; position: absolute; inset: 0; border: calc(4 * var(--preview-unit)) solid transparent; border-radius: inherit; transition: border-color 450ms cubic-bezier(.22,.61,.36,1); }
 .ooh-card img { width: 100%; height: auto; }
 .ooh-card:hover, .ooh-card:focus-visible { z-index: 2; transition-delay: 0s; }
-.ooh-card:hover .ooh-card-artwork, .ooh-card:focus-visible .ooh-card-artwork { transform: scale(1.15826) rotate(-8deg); box-shadow: 0 0 0 calc(1 * var(--preview-unit)) #ea5a2e, calc(10 * var(--preview-unit)) calc(8 * var(--preview-unit)) calc(15.3 * var(--preview-unit)) #0000004a; }
+.ooh-card:hover .ooh-card-artwork, .ooh-card:focus-visible .ooh-card-artwork { transform: scale(1.15826) rotate(-8deg); box-shadow: calc(10 * var(--preview-unit)) calc(8 * var(--preview-unit)) calc(15.3 * var(--preview-unit)) #0000004a; }
 .ooh-card:hover .ooh-card-artwork::after, .ooh-card:focus-visible .ooh-card-artwork::after { border-color: #ea5a2e; }
 .ooh-workflow { position: relative; isolation: isolate; margin-top: calc(25 * var(--du)); padding-bottom: calc(129 * var(--du)); }
 .ooh-workflow h3 { font: 400 calc(26 * var(--du))/1.2 var(--font-display); }
@@ -221,7 +222,7 @@ const partnerships = [
   .ooh-description { width: auto; max-width: 675px; margin-top: 20px; }
   .desktop-break { display: none; }
   .ooh-gallery { margin: 30px -20px 0; padding: 60px 32px; gap: 24px; overflow-x: auto; justify-content: flex-start; mask: none; scroll-snap-type: x proximity; }
-  .ooh-card { --preview-unit: 1px; flex-basis: clamp(160px, 25vw, 220px); border-radius: 11px; scroll-snap-align: center; scroll-margin-inline: 40px; }
+  .ooh-card { --preview-unit: 1px; flex-basis: clamp(160px, 25vw, 220px); border-radius: 14px; scroll-snap-align: center; scroll-margin-inline: 40px; }
   .ooh-workflow { margin-top: 46px; padding-bottom: 40px; }
   .ooh-workflow h3 { font-size: 22px; line-height: 1.25; }
   .workflow-decoration { overflow: hidden; }

@@ -274,14 +274,15 @@ const musicServices = [
   mask: url("../../assets/services/figma/imgImage54.svg") center / 100% 100% no-repeat;
 }
 .kol-gallery-track { display: flex; gap: calc(10 * var(--du)); align-items: center; width: max-content; height: 100%; margin-left: calc(-97 * var(--du)); }
-.kol-preview { --preview-unit: var(--du); flex: 0 0 calc(296 * var(--du)); position: relative; z-index: 0; padding: 0; width: calc(296 * var(--du)); height: calc(190 * var(--du)); border: 0; border-radius: calc(10 * var(--du)); background: transparent; transition: z-index 0s 450ms; }
+.kol-preview { --preview-unit: var(--du); flex: 0 0 calc(296 * var(--du)); position: relative; padding: 0; width: calc(296 * var(--du)); height: calc(190 * var(--du)); border: 0; border-radius: calc(10 * var(--du)); background: transparent; }
 /* Keep the hit area still while the artwork tilts, including during its return. */
-.kol-preview-artwork { display: block; position: relative; width: 100%; height: 100%; border: calc(2 * var(--preview-unit)) solid #000; border-radius: inherit; background: #111; pointer-events: none; transform: scale(1) rotate(0deg); transition: transform 450ms cubic-bezier(.22,.61,.36,1), border-color 450ms cubic-bezier(.22,.61,.36,1), box-shadow 450ms cubic-bezier(.22,.61,.36,1); }
+.kol-preview-artwork { display: block; position: relative; z-index: 0; width: 100%; height: 100%; border: calc(2 * var(--preview-unit)) solid #000; border-radius: inherit; background: #111; pointer-events: none; transform: scale(1) rotate(0deg); transition: transform 450ms cubic-bezier(.22,.61,.36,1), border-color 450ms cubic-bezier(.22,.61,.36,1), box-shadow 450ms cubic-bezier(.22,.61,.36,1), z-index 0s 450ms; }
 .kol-preview-artwork::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(to top, #000c, transparent 42.4%); }
 .kol-preview img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
-.kol-preview:hover, .kol-preview:focus-visible { z-index: 2; transition-delay: 0s; }
-.kol-preview:hover .kol-preview-artwork, .kol-preview:focus-visible .kol-preview-artwork { transform: scale(1.15826) rotate(-8deg); border-color: #ea5a2e; box-shadow: 0 0 0 calc(1 * var(--preview-unit)) #ea5a2e, calc(10 * var(--preview-unit)) calc(8 * var(--preview-unit)) calc(15.3 * var(--preview-unit)) #0000004a; }
-.kol-preview:focus-visible { outline: 2px solid #ea5a2e; outline-offset: 4px; }
+/* Active cards stay above returning artwork, even when the next card is earlier in the DOM. */
+.kol-preview:focus-visible { z-index: 2; outline: 2px solid #ea5a2e; outline-offset: 4px; }
+.kol-preview:hover { z-index: 3; }
+.kol-preview:hover .kol-preview-artwork, .kol-preview:focus-visible .kol-preview-artwork { z-index: 1; transition-delay: 0s; transform: scale(1.15826) rotate(-8deg); border-color: #ea5a2e; box-shadow: 0 0 0 calc(1 * var(--preview-unit)) #ea5a2e, calc(10 * var(--preview-unit)) calc(8 * var(--preview-unit)) calc(15.3 * var(--preview-unit)) #0000004a; }
 .community-card {
   height: calc(705 * var(--du));
   margin-top: calc(166 * var(--du));
