@@ -271,7 +271,7 @@ onBeforeUnmount(() => {
   width: calc(1000 * var(--du));
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: space-evenly;
   font: 400 calc(20 * var(--du))/1.2 var(--font-display);
 }
 .footer-nav button {
@@ -341,9 +341,13 @@ onBeforeUnmount(() => {
     left: auto;
     transform: none;
     width: 100%;
+    display: grid;
+    grid-template-columns: 3fr max-content 1fr max-content 1fr max-content 3fr;
     font-size: 14px;
-    justify-content: space-evenly;
   }
+  .footer-nav > :nth-child(1) { grid-column: 2; }
+  .footer-nav > :nth-child(2) { grid-column: 4; }
+  .footer-nav > :nth-child(3) { grid-column: 6; }
 }
 @media (max-width: 500px) {
   .site-footer { min-height: 560px; }
